@@ -1,10 +1,10 @@
 module github.com/samber/slog-microsoft-teams/v2
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/samber/lo v1.53.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
 
 require (
